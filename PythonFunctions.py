@@ -43,3 +43,8 @@ def multiply(x):
 result = multiply(calc(20,30))
 print(result)
 
+def stats(nums):
+
+    return min(nums), max(nums), sum(nums)/len(nums)
+
+print(stats([10,20,30]))
