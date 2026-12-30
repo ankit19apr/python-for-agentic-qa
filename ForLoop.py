@@ -166,4 +166,19 @@ for employee, salary in employee_salaries.items():
     else:
         print("Employee with salary greater than 50000:", employee, "-", salary)    
 
-        
+
+# Extract last digits from list of IDs and print them
+ids = ["EMP-12345", "EMP-67890", "EMP-54321", "EMP-98765", "EMP-43210"]
+for id in ids:
+    last_digit = id[-5:]  # Extract the last 5 characters of the ID
+    print("Last digit of ID", id, "is", last_digit)
+
+
+# Clean City names
+
+cities = ["New York", "Los Angeles", "Chicago", "Houston", "Phoenix"]
+cleaned_cities = []
+for city in cities:
+    cleaned_city = city.strip().title()  # Remove leading/trailing whitespace and capitalize each word
+    cleaned_cities.append(cleaned_city)
+print("Cleaned City names:", cleaned_cities)
