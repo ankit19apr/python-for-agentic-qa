@@ -205,15 +205,27 @@ while x<=10:
     print(x)  # Print only odd numbers  
 
 
-    # Password system using while loop and break statement
+# Password system using while loop and break statement
 password = ""
-attempts = 3
-while password != "admin123" and attempts <3:
+attempts = 0
+max_attempts = 3
+
+while attempts < max_attempts:
     password = input("Enter password: ")
     attempts += 1
+
     if password == "admin123":
         print("Access granted!")
         break  # Exit the loop if the correct password is entered
+
+    attempts_left = max_attempts - attempts
+    if attempts_left > 0:
+        print("Incorrect password. Try again.", "Attempts left:", attempts_left)
     else:
-        print("Incorrect password. Try again.") 
+        print("Incorrect password.")
+        print("Attempts expired")
+
+
+
+
 
