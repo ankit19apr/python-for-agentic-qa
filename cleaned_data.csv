@@ -1,0 +1,9 @@
+emp_id,full_name,city,department,salary,join_date
+101,Rohit Sharma,Shimla,IT,75000.0,2022-03-15
+102,Priya Verma,Chandigarh,HR,62000.0,2021-07-01
+103,Amit   Singh,Manali,FINANCE,,2023-01-10
+104,Neha Gupta,Mumbai,IT,88000.0,2020-11-22
+105,Vikram Malhotra,Delhi,MARKETING,71000.0,
+106,Anjali Nair,Pune,HR,64000.0,2022-09-05
+107,Karthik Iyer,Bengaluru,IT,95000.0,2019-06-18
+108,Sneha Patel,Ahmedabad,FINANCE,69000.0,2023-04-12
