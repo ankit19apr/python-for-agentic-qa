@@ -1,0 +1,9 @@
+emp_id ,  name , role ,  department , salary , city
+101 ,   aarav sharma  , qa automation lead ,  engineering ,  1850000 , pune
+102,  PRIYA VERMA ,Backend Developer,  ENGINEERING , 1620000,   bengaluru
+
+103 , rohan mehta  ,  product manager ,Product ,  2100000 ,  MUMBAI  
+104,   Sneha Iyer,  sdet specialist , engineering, 1780000 , pune  
+   ,  ,  ,  ,  ,  
+105 , vikram nair ,  Data Analyst  ,  ANALYTICS ,  1250000 ,   hyderabad
+106 ,  ananya gupta , devops engineer ,  infrastructure , 1900000 ,  gurugram 
